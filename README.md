@@ -121,7 +121,7 @@ Load into PostgreSQL
 ### Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/E-Macharia/pipeguard-ai.git
 cd PipeGuard-AI
 ```
 
