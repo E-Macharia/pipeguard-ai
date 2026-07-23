@@ -6,3 +6,16 @@ psycopg2-binary
 python-dotenv
 pytest
 pandera
+great-expectations
+streamlit
+plotly
+ruff
+
+# pandas>=2.2,<3
+# numpy>=1.26
+# SQLAlchemy>=2.0,<3
+# great-expectations>=0.18,<1.0
+# streamlit>=1.36,<2
+# plotly>=5.22,<6
+# pytest>=8.2,<9
+# ruff>=0.5,<1
