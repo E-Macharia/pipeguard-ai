@@ -1,0 +1,33 @@
+# Python
+
+__pycache__/
+*.pyc
+
+venv/
+
+
+# Environment
+
+.env
+
+
+# Database
+
+*.db
+
+
+# Data
+
+data/raw/*.csv
+data/processed/*.csv
+
+
+# Streamlit
+
+.streamlit/
+
+
+# IDE
+
+.vscode/
+.idea/

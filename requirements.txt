@@ -1,8 +1,54 @@
+# ==========================
+# Data Engineering
+# ==========================
 pandas
 numpy
 faker
+
+
+# ==========================
+# Database
+# ==========================
 sqlalchemy
 psycopg2-binary
+
+
+# ==========================
+# Environment Configuration
+# ==========================
 python-dotenv
-pytest
+
+
+# ==========================
+# Backend API
+# ==========================
+fastapi
+uvicorn
+
+
+# ==========================
+# Data Validation
+# ==========================
 pandera
+pydantic
+
+
+# ==========================
+# Dashboard
+# ==========================
+streamlit
+plotly
+requests
+
+
+# ==========================
+# Machine Learning
+# ==========================
+scikit-learn
+
+
+# ==========================
+# Testing
+# ==========================
+pytest
+httpx
